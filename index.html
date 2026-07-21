@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Gilliard Maykon — Realismo extremo em preto e cinza. Estúdio de tatuagem em Águas Claras, Brasília. Agendamento pelo WhatsApp." />
+  <meta property="og:title" content="Maykon Ink — Realismo em Preto e Cinza | Brasília" />
+  <meta property="og:description"
+    content="Tatuagens de realismo extremo em preto e cinza. Águas Claras, Brasília-DF." />
+  <title>Maykon Ink — Realismo em Preto e Cinza | Brasília</title>
+
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'none'; frame-src https://www.google.com https://maps.google.com;" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Archivo:wght@400;500;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <style>
+    :root {
+      --ink: #0a0a0b;
+      --graphite: #151517;
+      --smoke: #242427;
+      --line: #2e2e32;
+      --bone: #e9e5dc;
+      --ash: #98948b;
+      --blood: #a11d1d;
+      --max: 1140px;
+      --radius: 2px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important
+      }
+    }
+
+    body {
+      background: var(--ink);
+      color: var(--bone);
+      font-family: 'Archivo', system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* Grão de grafite sobre a página inteira — assinatura visual */
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 999;
+      opacity: .05;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+    }
+
+    img {
+    max-width: 100%; 
+    display: block
+  } 
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    ul {
+      list-style: none
+    }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 24px
+    }
+
+    .eyebrow {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .72rem;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--ash);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 34px;
+      height: 1px;
+      background: var(--blood)
+    }
+
+    h2 {
+      font-family: 'Archivo', sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.9rem, 4.5vw, 3rem);
+      letter-spacing: -.02em;
+      line-height: 1.08;
+      margin: 14px 0 18px;
+      text-transform: uppercase;
+    }
+
+    section {
+      padding: 110px 0;
+      border-top: 1px solid var(--line)
+    }
+
+    .lead {
+      color: var(--ash);
+      max-width: 56ch
+    }
+
+    /* ===== NAV ===== */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      background: rgba(10, 10, 11, .82);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-family: 'Pirata One', serif;
+      font-size: 1.7rem;
+      letter-spacing: .02em;
+      line-height: 1;
+    }
+
+    .logo span {
+      color: var(--ash)
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px
+    }
+
+    .nav-links a {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .75rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--ash);
+      transition: color .2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--bone)
+    }
+
+    .nav-cta {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .72rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      border: 1px solid var(--bone);
+      padding: 9px 18px;
+      border-radius: var(--radius);
+      transition: background .2s, color .2s;
+    }
+
+    .nav-cta:hover,
+    .nav-cta:focus-visible {
+      background: var(--bone);
+      color: var(--ink)
+    }
+
+    .burger {
+      display: none;
+      background: none;
+      border: 0;
+      cursor: pointer;
+      padding: 8px
+    }
+
+    .burger span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--bone);
+      margin: 5px 0;
+      transition: transform .25s, opacity .25s
+    }
+
+    .burger[aria-expanded="true"] span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg)
+    }
+
+    .burger[aria-expanded="true"] span:nth-child(2) {
+      opacity: 0
+    }
+
+    .burger[aria-expanded="true"] span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg)
+    }
+
+    /* ===== HERO ===== */
+    header.hero {
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      padding: 120px 0 80px;
+      border: 0;
+    }
+
+    .hero-title {
+      font-family: 'Pirata One', serif;
+      font-weight: 400;
+      font-size: clamp(4.2rem, 15vw, 12.5rem);
+      line-height: .92;
+      letter-spacing: .01em;
+      text-transform: none;
+    }
+
+    .hero-title .ink {
+      -webkit-text-stroke: 1.5px var(--bone);
+      color: transparent;
+    }
+
+    .hero-sub {
+      margin-top: 34px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 40px;
+      align-items: center;
+    }
+
+    .hero-sub p {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .78rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--ash);
+    }
+
+    .hero-sub p b {
+      color: var(--bone);
+      font-weight: 500
+    }
+
+    .hero-actions {
+      margin-top: 48px;
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .8rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      padding: 16px 30px;
+      border-radius: var(--radius);
+      border: 1px solid var(--bone);
+      transition: background .2s, color .2s, border-color .2s;
+      cursor: pointer;
+      background: none;
+      color: var(--bone);
+    }
+
+    .btn.solid {
+      background: var(--bone);
+      color: var(--ink)
+    }
+
+    .btn.solid:hover,
+    .btn.solid:focus-visible {
+      background: transparent;
+      color: var(--bone)
+    }
+
+    .btn.ghost:hover,
+    .btn.ghost:focus-visible {
+      background: var(--bone);
+      color: var(--ink)
+    }
+
+    .hero-scroll {
+      position: absolute;
+      bottom: 34px;
+      left: 24px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .68rem;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+      color: var(--ash);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .hero-scroll::after {
+      content: "";
+      width: 1px;
+      height: 44px;
+      background: linear-gradient(var(--ash), transparent)
+    }
+
+    /* faixa deslizante */
+    .marquee {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 16px 0;
+      background: var(--graphite);
+    }
+
+    .marquee-track {
+      display: inline-block;
+      animation: slide 28s linear infinite
+    }
+
+    .marquee span {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .75rem;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--ash);
+      margin: 0 34px;
+    }
+
+    .marquee span::after {
+      content: "✦";
+      margin-left: 34px;
+      color: var(--blood)
+    }
+
+    @keyframes slide {
+      from {
+        transform: translateX(0)
+      }
+
+      to {
+        transform: translateX(-50%)
+      }
+    }
+
+    /* ===== PORTFÓLIO ===== */
+    .grid {
+      margin-top: 56px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .work {
+      position: relative;
+      aspect-ratio: 4/5;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .work img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: contrast(1.06);
+      transition: transform .5s ease, filter .4s
+    }
+
+    .work:hover img,
+    .work:focus-visible img {
+      transform: scale(1.035);
+      filter: contrast(1.12)
+    }
+
+    .work .tag {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .66rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      background: rgba(10, 10, 11, .78);
+      border: 1px solid var(--line);
+      padding: 6px 10px;
+      color: var(--bone);
+    }
+
+    .work.placeholder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ash);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .7rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .grid-note {
+      margin-top: 22px;
+      color: var(--ash);
+      font-size: .85rem;
+    }
+
+    .grid-note a {
+      color: var(--bone);
+      border-bottom: 1px solid var(--blood)
+    }
+
+    /* lightbox */
+    dialog.lightbox {
+      border: 0;
+      background: rgba(10, 10, 11, .94);
+      width: 100vw;
+      height: 100vh;
+      max-width: 100vw;
+      max-height: 100vh;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+    }
+
+    dialog.lightbox[open] {
+      display: flex
+    }
+
+    dialog.lightbox img {
+      max-height: 88vh;
+      max-width: 92vw;
+      object-fit: contain;
+      border: 1px solid var(--line)
+    }
+
+    dialog.lightbox button {
+      position: absolute;
+      top: 22px;
+      right: 26px;
+      background: none;
+      border: 1px solid var(--line);
+      color: var(--bone);
+      font-family: 'IBM Plex Mono', monospace;
+      padding: 8px 14px;
+      cursor: pointer;
+      font-size: .75rem;
+      letter-spacing: .12em;
+    }
+
+    /* ===== SOBRE ===== */
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      margin-top: 20px
+    }
+
+    .about-photo {
+      aspect-ratio: 4/5;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ash);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .7rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 20px;
+      overflow: hidden;
+    }
+
+    .about-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: contrast(1.05)
+    }
+
+    .about-copy p {
+      color: var(--ash);
+      margin-bottom: 18px
+    }
+
+    .about-copy p b {
+      color: var(--bone);
+      font-weight: 600
+    }
+
+    .about-stats {
+      display: flex;
+      gap: 44px;
+      margin-top: 34px;
+      flex-wrap: wrap
+    }
+
+    .stat .n {
+      font-family: 'Pirata One', serif;
+      font-size: 2.4rem;
+      line-height: 1
+    }
+
+    .stat .l {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .66rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--ash);
+      margin-top: 6px
+    }
+
+    /* ===== AGENDAMENTO ===== */
+    .book {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 60px;
+      margin-top: 20px
+    }
+
+    .steps {
+      margin-top: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 0
+    }
+
+    .step {
+      display: flex;
+      gap: 20px;
+      padding: 22px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .step:last-child {
+      border-bottom: 1px solid var(--line)
+    }
+
+    .step .k {
+      font-family: 'Pirata One', serif;
+      font-size: 1.5rem;
+      color: var(--ash);
+      min-width: 34px;
+    }
+
+    .step h3 {
+      font-size: .95rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .05em
+    }
+
+    .step p {
+      color: var(--ash);
+      font-size: .88rem;
+      margin-top: 4px
+    }
+
+    form {
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 38px;
+    }
+
+    .field {
+      margin-bottom: 22px
+    }
+
+    label {
+      display: block;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .68rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--ash);
+      margin-bottom: 9px;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      background: var(--ink);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      color: var(--bone);
+      font-family: 'Archivo', sans-serif;
+      font-size: .95rem;
+      padding: 13px 15px;
+      transition: border-color .2s;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--bone)
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 110px
+    }
+
+    .two {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px
+    }
+
+    .hp {
+      position: absolute;
+      left: -9999px;
+      opacity: 0;
+      height: 0;
+      overflow: hidden
+    }
+
+    /* honeypot anti-spam */
+    .form-note {
+      font-size: .78rem;
+      color: var(--ash);
+      margin-top: 16px
+    }
+
+    .wa-btn {
+      width: 100%;
+      justify-content: center;
+      background: var(--bone);
+      color: var(--ink);
+      border-color: var(--bone);
+    }
+
+    .wa-btn:hover,
+    .wa-btn:focus-visible {
+      background: transparent;
+      color: var(--bone)
+    }
+
+    /* ===== SORTEIO ===== */
+    .raffle {
+      background: var(--graphite);
+    }
+
+    .raffle-box {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 52px;
+      margin-top: 40px;
+      position: relative;
+      overflow: hidden;
+      background: var(--ink);
+    }
+
+    .raffle-box::before {
+      content: "SORTEIO";
+      position: absolute;
+      right: -28px;
+      top: 50%;
+      transform: translateY(-50%) rotate(90deg);
+      font-family: 'Pirata One', serif;
+      font-size: 5.4rem;
+      color: transparent;
+      -webkit-text-stroke: 1px var(--smoke);
+      pointer-events: none;
+    }
+
+    .raffle-badge {
+      display: inline-block;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .66rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--bone);
+      background: var(--blood);
+      padding: 7px 14px;
+      border-radius: var(--radius);
+      margin-bottom: 20px;
+    }
+
+    .raffle-box h3 {
+      font-family: 'Pirata One', serif;
+      font-weight: 400;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      line-height: 1.1;
+      max-width: 20ch;
+    }
+
+    .raffle-box p {
+      color: var(--ash);
+      margin-top: 16px;
+      max-width: 52ch
+    }
+
+    .raffle-rules {
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 60ch
+    }
+
+    .raffle-rules li {
+      display: flex;
+      gap: 14px;
+      color: var(--ash);
+      font-size: .9rem;
+    }
+
+    .raffle-rules li::before {
+      content: "—";
+      color: var(--blood);
+      flex-shrink: 0
+    }
+
+    .raffle-box .btn {
+      margin-top: 34px
+    }
+
+    /* ===== CURSO ===== */
+    .course-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 60px;
+      align-items: center;
+      margin-top: 20px
+    }
+
+    .course-copy p {
+      color: var(--ash);
+      margin-bottom: 16px
+    }
+
+    .course-copy p b {
+      color: var(--bone);
+      font-weight: 600
+    }
+
+    .course-list {
+      margin: 26px 0 34px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px
+    }
+
+    .course-list li {
+      display: flex;
+      gap: 14px;
+      align-items: baseline
+    }
+
+    .course-list li::before {
+      content: "✦";
+      color: var(--blood);
+      font-size: .7rem
+    }
+
+    .course-photo {
+      aspect-ratio: 1;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ash);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .7rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 20px;
+      overflow: hidden;
+    }
+
+    .course-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: contrast(1.05)
+    }
+
+    /* ===== LOCAL ===== */
+    .loc {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 60px;
+      margin-top: 20px
+    }
+
+    .loc-info {
+      display: flex;
+      flex-direction: column;
+      gap: 26px
+    }
+
+    .loc-item h3 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .68rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--ash);
+      margin-bottom: 8px;
+    }
+
+    .loc-item p,
+    .loc-item a {
+      font-size: 1.05rem
+    }
+
+    .loc-item a {
+      border-bottom: 1px solid var(--blood)
+    }
+
+    .map {
+      aspect-ratio: 16/10;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--graphite);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ash);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .7rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .map iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 60px 0 40px;
+      background: var(--graphite)
+    }
+
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 30px
+    }
+
+    .foot .logo {
+      font-size: 2.2rem
+    }
+
+    .foot-links {
+      display: flex;
+      gap: 26px;
+      flex-wrap: wrap
+    }
+
+    .foot-links a {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .72rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--ash);
+      transition: color .2s;
+    }
+
+    .foot-links a:hover {
+      color: var(--bone)
+    }
+
+    .foot-base {
+      margin-top: 44px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: .66rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--ash);
+    }
+
+    /* reveal on scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity .7s ease, transform .7s ease
+    }
+
+    .reveal.in {
+      opacity: 1;
+      transform: none
+    }
+
+    /* focus visível */
+    :focus-visible {
+      outline: 2px solid var(--bone);
+      outline-offset: 3px
+    }
+
+    /* ===== RESPONSIVO ===== */
+    @media (max-width:900px) {
+      section {
+        padding: 80px 0
+      }
+
+      .grid {
+        grid-template-columns: repeat(2, 1fr)
+      }
+
+      .about,
+      .book,
+      .course-grid,
+      .loc {
+        grid-template-columns: 1fr;
+        gap: 44px
+      }
+
+      .nav-links {
+        position: fixed;
+        inset: 64px 0 auto 0;
+        background: var(--ink);
+        border-bottom: 1px solid var(--line);
+        flex-direction: column;
+        gap: 0;
+        padding: 10px 24px 24px;
+        display: none;
+      }
+
+      .nav-links.open {
+        display: flex
+      }
+
+      .nav-links a {
+        padding: 14px 0;
+        border-bottom: 1px solid var(--line)
+      }
+
+      .burger {
+        display: block
+      }
+
+      .nav-cta {
+        display: none
+      }
+
+      form {
+        padding: 26px
+      }
+
+      .two {
+        grid-template-columns: 1fr
+      }
+
+      .raffle-box {
+        padding: 32px
+      }
+
+      .raffle-box::before {
+        display: none
+      }
+    }
+
+    @media (max-width:520px) {
+      .grid {
+        grid-template-columns: 1fr
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="logo">Maykon <span>Ink</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#sobre">O Artista</a></li>
+        <li><a href="#agendamento">Agendamento</a></li>
+       <!-- <li><a href="#sorteio">Sorteio</a></li> -->
+        <li><a href="#curso">Curso</a></li>
+        <li><a href="#local">Estúdio</a></li>
+      </ul>
+      <a href="#agendamento" class="nav-cta">Agendar sessão</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Realismo extremo em preto e cinza — Brasília · DF</p>
+      <h1 class="hero-title">Gilliard<br><span class="ink">Maykon</span></h1>
+      <div class="hero-sub">
+        <p><b>Águas Claras</b> — Le Quartier Águas Claras</p>
+        <p>Atendimento no <b>Brasil</b> e temporadas na <b>Europa</b></p>
+      </div>
+      <div class="hero-actions">
+        <a href="#agendamento" class="btn solid">Agendar pelo WhatsApp</a>
+        <a href="#portfolio" class="btn ghost">Ver trabalhos</a>
+      </div>
+    </div>
+    <p class="hero-scroll">Role para ver</p>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Realismo preto e cinza</span><span>Fechamento de braço</span><span>Fechamento de
+        costas</span><span>Retratos</span><span>Cobertura</span><span>Agenda aberta</span>
+      <span>Realismo preto e cinza</span><span>Fechamento de braço</span><span>Fechamento de
+        costas</span><span>Retratos</span><span>Cobertura</span><span>Agenda aberta</span>
+    </div>
+  </div>
+
+  <!-- ===== PORTFÓLIO ===== -->
+  <section id="portfolio">
+    <div class="wrap">
+      <p class="eyebrow reveal">Portfólio</p>
+      <h2 class="reveal">Pele como tela.<br>Grafite como referência.</h2>
+      <p class="lead reveal">Cada projeto nasce de um estudo de sombra, contraste e anatomia. Sem atalhos, sem repetição
+        — a peça é desenhada para o seu corpo.</p>
+ 
+      <div class="grid reveal">
+        
+        <figure class="work" tabindex="0" data-full="fotos/fototatu1.jpg">
+          <img src="fotos/fototatu1.jpg" alt="Tatuagem realismo preto e cinza" loading="lazy" />
+          <figcaption class="tag">Realismo · P&C</figcaption>
+        </figure>
+
+        <figure class="work" tabindex="0" data-full="fotos/fototatu2.jpg">
+          <img src="fotos/fototatu2.jpg" alt="Tatuagem realismo preto e cinza" loading="lazy" />
+          <figcaption class="tag">Realismo · P&C</figcaption>
+        </figure>
+
+        <figure class="work" tabindex="0" data-full="fotos/fototatu3.jpg">
+          <img src="fotos/fototatu3.jpg" alt="Tatuagem realismo preto e cinza" loading="lazy" />
+          <figcaption class="tag">Realismo · P&C</figcaption>
+        </figure>
+        <figure class="work" tabindex="0" data-full="fotos/fototatu4.jpg">
+          <img src="fotos/fototatu4.jpg" alt="Tatuagem realismo preto e cinza" loading="lazy" />
+          <figcaption class="tag">Realismo · P&C</figcaption>
+        </figure>
+        <figure class="work" tabindex="0" data-full="fotos/fototatu5.jpg">
+          <img src="fotos/fototatu5.jpg" alt="Tatuagem realismo preto e cinza" loading="lazy" />
+          <figcaption class="tag">Realismo · P&C</figcaption>
+        </figure><figure class="work" tabindex="0" data-full="fotos/fototatu6.jpg">
+          <img src="fotos/fototatu6.jpg" alt="Tatuagem realismo preto e cinza" loading="lazy" />
+          <figcaption class="tag">Realismo · P&C</figcaption>
+        </figure>
+      </div>
+
+      <p class="grid-note">Acompanhe os trabalhos mais recentes no Instagram: <a
+          href="https://www.instagram.com/maykon_ink/" target="_blank" rel="noopener noreferrer">@maykon_ink</a></p>
+    </div>
+  </section>
+
+  <dialog class="lightbox" id="lightbox">
+    <button id="lbClose" aria-label="Fechar">Fechar ✕</button>
+    <img id="lbImg" src="" alt="Trabalho em destaque" />
+  </dialog>
+
+  <!-- ===== SOBRE ===== -->
+  <section id="sobre">
+    <div class="wrap">
+      <p class="eyebrow reveal">O artista</p>
+      <div class="about">
+        <div class="about-photo reveal">
+          <img src="fotos/maykon.jpg" alt="Gilliard Maykon no estúdio" /> 
+        </div>
+        <div class="about-copy reveal">
+          <h2>Gilliard Maykon</h2>
+          <p><b>Especialista em realismo extremo em preto e cinza</b>, Maykon transforma referências fotográficas em
+            peças que parecem respirar na pele. Sombras densas, transições suaves e um nível de detalhe que só se
+            percebe de perto.</p>
+          <p>Radicado em Brasília e atendendo no estúdio <b>Le Quartier</b>, em Águas Claras, ele também realiza
+            temporadas de atendimento na Europa — levando o realismo brasileiro para além das fronteiras.</p>
+          <p>Cada sessão começa muito antes da máquina ligar: estudo da referência, adaptação à anatomia e um projeto
+            exclusivo, desenhado uma única vez, para uma única pessoa.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <div class="n">P&C</div>
+              <div class="l">Realismo preto e cinza</div>
+            </div>
+            <div class="stat">
+              <div class="n">BSB</div>
+              <div class="l">Águas Claras · DF</div>
+            </div>
+            <div class="stat">
+              <div class="n">BR·EU</div>
+              <div class="l">Atendimento internacional</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AGENDAMENTO ===== -->
+  <section id="agendamento">
+    <div class="wrap">
+      <p class="eyebrow reveal">Agendamento</p>
+      <div class="book">
+        <div class="reveal">
+          <h2>Sua próxima tatuagem começa aqui</h2>
+          <p class="lead">Preencha o formulário ao lado. Ao enviar, a conversa abre direto no WhatsApp do Maykon com
+            todas as informações do seu projeto — sem cadastro, sem enrolação.</p>
+          <div class="steps">
+            <div class="step">
+              <div class="k">I</div>
+              <div>
+                <h3>Conte sua ideia</h3>
+                <p>Descreva o que você quer tatuar e envie referências pelo WhatsApp.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="k">II</div>
+              <div>
+                <h3>Orçamento e data</h3>
+                <p>Você recebe o valor, a estimativa de sessões e as datas disponíveis.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="k">III</div>
+              <div>
+                <h3>Sinal e projeto</h3>
+                <p>Com o sinal confirmado, o desenho exclusivo entra em produção.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="k">IV</div>
+              <div>
+                <h3>Sessão</h3>
+                <p>No dia marcado, é só chegar. Cuidados pós-tattoo são enviados por escrito.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form id="bookingForm" class="reveal" novalidate>
+          <div class="two">
+            <div class="field">
+              <label for="nome">Seu nome</label>
+              <input type="text" id="nome" name="nome" maxlength="60" required autocomplete="name" />
+            </div>
+            <div class="field">
+              <label for="local">Local do corpo</label>
+              <input type="text" id="local" name="local" maxlength="40" placeholder="Ex.: costas, antebraço" required />
+            </div>
+          </div>
+          <div class="two">
+            <div class="field">
+              <label for="tamanho">Tamanho aproximado</label>
+              <select id="tamanho" name="tamanho" required>
+                <option value="" disabled selected>Selecione</option>
+                <option>Pequena (até 10cm)</option>
+                <option>Média (10–20cm)</option>
+                <option>Grande (20cm+)</option>
+                <option>Fechamento (braço/costas/perna)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="primeira">É sua primeira tatuagem?</label>
+              <select id="primeira" name="primeira" required>
+                <option value="" disabled selected>Selecione</option>
+                <option>Sim</option>
+                <option>Não</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="ideia">Descreva sua ideia</label>
+            <textarea id="ideia" name="ideia" maxlength="600"
+              placeholder="Ex.: retrato realista do meu avô, em preto e cinza, com fundo de fumaça..."
+              required></textarea>
+          </div>
+          <div class="field">
+            <label for="disponibilidade">Melhor período para a sessão</label>
+            <select id="disponibilidade" name="disponibilidade" required>
+              <option value="" disabled selected>Selecione</option>
+              <option>Dias de semana — manhã</option>
+              <option>Dias de semana — tarde</option>
+              <option>Fim de semana</option>
+              <option>Flexível</option>
+            </select>
+          </div>
+         
+          <div class="hp" aria-hidden="true">
+            <label for="site">Site</label>
+            <input type="text" id="site" name="site" tabindex="-1" autocomplete="off" />
+          </div>
+          <button type="submit" class="btn wa-btn">Enviar pelo WhatsApp →</button>
+          <p class="form-note">Seus dados não ficam salvos neste site — vão direto para a conversa no WhatsApp.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SORTEIO ===== 
+  <section id="sorteio" class="raffle">
+    <div class="wrap">
+      <p class="eyebrow reveal">Sorteio</p>
+      <h2 class="reveal">Uma costa fechada.<br>Pode ser a sua.</h2>
+      <div class="raffle-box reveal">
+        <span class="raffle-badge">Vagas limitadas</span>
+        <h3>Concorra a um fechamento de costas completo em realismo preto e cinza</h3>
+        <p>Um projeto exclusivo, avaliado em milhares de reais, desenhado do zero para o vencedor. Todas as sessões
+          incluídas, do primeiro traço à última sombra.</p>
+        <ul class="raffle-rules">
+          <li>Participação a partir de R$ 2 por número.</li>
+          <li>Resultado apurado pela Loteria Federal — verificável por qualquer participante.</li>
+          <li>Lista de números e regulamento completo divulgados antes do sorteio.</li>
+          <li>Prêmio pessoal e intransferível, com agendamento em até 6 meses.</li>
+        </ul>
+        <a href="#" id="raffleCta" class="btn solid" target="_blank" rel="noopener noreferrer">Quero participar</a>
+      </div>
+    </div>
+  </section>
+  -->
+
+  <!-- ===== CURSO ===== -->
+  <section id="curso">
+    <div class="wrap">
+      <p class="eyebrow reveal">Curso</p>
+      <div class="course-grid">
+        <div class="course-copy reveal">
+          <h2>Aprenda realismo com quem vive disso</h2>
+          <p>O realismo em preto e cinza não se aprende copiando tutorial. Se aprende entendendo <b>luz, sombra e
+              pele</b> — e treinando com método, do jeito certo, desde o início.</p>
+          <p>No curso do Maykon, você acompanha o processo completo: da leitura da referência fotográfica à construção
+            de camadas de cinza que não estouram na cicatrização.</p>
+          <ul class="course-list">
+            <li>Construção de sombras e transições suaves na pele</li>
+            <li>Leitura de referência e adaptação à anatomia</li>
+            <li>Configuração de máquina, agulhas e diluições para P&C</li>
+            <li>Os erros que atrasam anos na evolução — e como evitá-los</li>
+          </ul>
+          <a href="#" id="courseCta" class="btn solid">Quero saber mais sobre o curso</a>
+        </div>
+        <div class="course-photo reveal">
+          <img src="fotos/tatuando.jpg" alt="Maykon tatuando durante mentoria" /> 
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LOCAL ===== -->
+  <section id="local">
+    <div class="wrap">
+      <p class="eyebrow reveal">O estúdio</p>
+      <div class="loc">
+        <div class="loc-info reveal">
+          <h2>Le Quartier Águas Claras</h2>
+          <div class="loc-item">
+            <h3>Endereço</h3>
+            <p>Águas Claras, Brasília — DF<br>
+              Ed. Le Quartier<br>
+              Avenida Pau Brasil, Lote 10<br>
+              Águas Claras, Brasília – DF<br>
+              CEP 71926-000
+            </p>
+          </div>
+          <div class="loc-item">
+            <h3>Horário</h3>
+            <p>Seg a Sáb — atendimento com hora marcada</p>
+          </div>
+          <div class="loc-item">
+            <h3>Contato</h3>
+            <a href="https://wa.me/message/Q23W2DGXO2R6I1" target="_blank" rel="noopener noreferrer">WhatsApp —
+              agendamento</a>
+          </div>
+          <div class="loc-item">
+            <h3>Instagram</h3>
+            <a href="https://www.instagram.com/maykon_ink/" target="_blank" rel="noopener noreferrer">@maykon_ink</a>
+          </div>
+        </div>
+        <div class="map reveal">
+  <iframe
+    src="https://maps.google.com/maps?q=Le%20Quartier%20%C3%81guas%20Claras,%20Avenida%20Pau%20Brasil,%2010,%20Bras%C3%ADlia%20DF%2071926-000&output=embed"
+    width="100%"
+    height="100%"
+    style="border:0;"
+    loading="lazy"
+    allowfullscreen>
+  </iframe>
+</div>
+        </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <a href="#" class="logo">Maykon <span>Ink</span></a>
+        <div class="foot-links">
+          <a href="https://www.instagram.com/maykon_ink/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://wa.me/message/Q23W2DGXO2R6I1" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="#portfolio">Portfólio</a>
+          <a href="#agendamento">Agendamento</a>
+        </div>
+      </div>
+      <div class="foot-base">
+        <p>© <span id="year"></span> Maykon Ink — Brasília, DF</p>
+        <p>Realismo extremo em preto e cinza</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    "use strict";
+
+    const WHATSAPP_NUMERO = "5561998732437";
+    const WHATSAPP_LINK = "https://wa.me/message/Q23W2DGXO2R6I1";
+   
+    //const SORTEIO_LINK = "";
+    /* ============================================================ */
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Menu mobile
+    const burger = document.getElementById("burger");
+    const navLinks = document.getElementById("navLinks");
+    burger.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      burger.setAttribute("aria-expanded", String(open));
+    });
+    navLinks.addEventListener("click", (e) => {
+      if (e.target.tagName === "A") {
+        navLinks.classList.remove("open");
+        burger.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const reveals = document.querySelectorAll(".reveal");
+    if (reduceMotion || !("IntersectionObserver" in window)) {
+      reveals.forEach((el) => el.classList.add("in"));
+    } else {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((en) => {
+          if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+        });
+      }, { threshold: 0.12 });
+      reveals.forEach((el) => io.observe(el));
+    }
+
+    const lightbox = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lbImg");
+    document.querySelectorAll(".work[data-full]").forEach((fig) => {
+      const open = () => {
+        lbImg.src = fig.getAttribute("data-full");
+        lightbox.showModal();
+      };
+      fig.addEventListener("click", open);
+      fig.addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
+    });
+    document.getElementById("lbClose").addEventListener("click", () => lightbox.close());
+    lightbox.addEventListener("click", (e) => { if (e.target === lightbox) lightbox.close(); });
+
+  
+    const form = document.getElementById("bookingForm");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+
+      if (form.site.value.trim() !== "") return;
+
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      const clean = (v) => v.trim().slice(0, 600);
+
+      const msg =
+        "Olá, Maykon! Quero agendar uma tatuagem.\n\n" +
+        "*Nome:* " + clean(form.nome.value) + "\n" +
+        "*Local do corpo:* " + clean(form.local.value) + "\n" +
+        "*Tamanho:* " + clean(form.tamanho.value) + "\n" +
+        "*Primeira tatuagem:* " + clean(form.primeira.value) + "\n" +
+        "*Disponibilidade:* " + clean(form.disponibilidade.value) + "\n\n" +
+        "*Ideia:*\n" + clean(form.ideia.value);
+
+      let url;
+      if (WHATSAPP_NUMERO) {
+        url = "https://wa.me/" + WHATSAPP_NUMERO.replace(/\D/g, "") +
+          "?text=" + encodeURIComponent(msg);
+      } else {
+        
+        url = WHATSAPP_LINK;
+      }
+      window.open(url, "_blank", "noopener,noreferrer");
+    });
+
+    // CTA do sorteio
+    //const raffleCta = document.getElementById("raffleCta");
+    //raffleCta.href = SORTEIO_LINK || WHATSAPP_LINK;
+
+    // CTA do curso -> 
+    document.getElementById("courseCta").addEventListener("click", (e) => {
+      e.preventDefault();
+      const msg = "Olá, Maykon! Quero saber mais sobre o curso de realismo em preto e cinza.";
+      const url = WHATSAPP_NUMERO
+        ? "https://wa.me/" + WHATSAPP_NUMERO.replace(/\D/g, "") + "?text=" + encodeURIComponent(msg)
+        : WHATSAPP_LINK;
+      window.open(url, "_blank", "noopener,noreferrer");
+    });
+  </script>
+</body>
+
+</html>
